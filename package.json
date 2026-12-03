@@ -1,0 +1,10 @@
+{
+    "name": "greenstein-cold-call-server",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "engines": { "node": ">=18" },
+    "scripts": {
+          "start": "node tools/cold-call-server/server.mjs"
+    }
+}
