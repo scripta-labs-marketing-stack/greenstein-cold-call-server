@@ -3,8 +3,8 @@
     "cold-call-check@greenstein.design": {
       "updates": [
         {
-          "version": "2.2.0",
-          "update_link": "https://raw.githubusercontent.com/scripta-labs-marketing-stack/greenstein-cold-call-server/main/firefox-updates/cold-call-check-2.2.0.xpi"
+          "version": "2.3.0",
+          "update_link": "https://raw.githubusercontent.com/scripta-labs-marketing-stack/greenstein-cold-call-server/main/firefox-updates/cold-call-check-2.3.0.xpi"
         }
       ]
     }
