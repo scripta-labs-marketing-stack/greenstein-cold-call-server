@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "cold-call-check@greenstein.design": {
+      "updates": [
+        {
+          "version": "2.1.0",
+          "update_link": "https://raw.githubusercontent.com/scripta-labs-marketing-stack/greenstein-cold-call-server/main/firefox-updates/cold-call-check-2.1.0.xpi"
+        }
+      ]
+    }
+  }
+}
